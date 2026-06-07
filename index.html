@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灵感小宇宙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-aura" aria-hidden="true">
+    <span class="aura aura-pink"></span>
+    <span class="aura aura-apricot"></span>
+    <span class="aura aura-green"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="主导航">
+      <a class="brand" href="#top">
+        <span class="brand-mark">灵</span>
+        <span>灵感小宇宙</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a class="nav-link active" href="#life">生活提案</a>
+        <a class="nav-link" href="#cooler">种草冷静器</a>
+        <a class="nav-link" href="#notes">笔记生成</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <div class="hero-tags scroller">
+          <span>一个人出门</span>
+          <span>朋友小聚</span>
+          <span>约会半天</span>
+          <span>在家回血</span>
+          <span>买前冷静</span>
+          <span>记录今天</span>
+        </div>
+        <h1>今天怎么过？</h1>
+        <p>不知道去哪、买不买、怎么记下来，都可以先问问它。</p>
+        <a class="primary-btn" href="#life">帮我想想今天</a>
+      </div>
+
+      <div class="hero-life-card">
+        <div class="life-polaroid">
+          <span>17:20</span>
+          <strong>街角的光刚刚好</strong>
+          <p>不用特意找景点，走慢一点，路过橱窗和树影就很好拍。</p>
+        </div>
+        <div class="life-note">
+          <span>今天的小安排</span>
+          <strong>咖啡坐一会儿 → 慢慢走 → 晚上简单吃点 → 回家整理照片</strong>
+        </div>
+        <div class="life-receipt">
+          <span>钱可以花</span>
+          <strong>咖啡 / 正常晚饭</strong>
+          <span>先别买</span>
+          <strong>只为照片服务的小道具</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="life-section section-pad" id="life">
+      <div class="section-intro">
+        <span class="eyebrow">生活提案</span>
+        <h2>把“今天不知道怎么过”，变成一段不累的小安排。</h2>
+        <p>可以很具体，也可以只说一句：我有点累，想出去走走。</p>
+      </div>
+
+      <div class="life-layout">
+        <aside class="input-panel">
+          <form id="lifeForm" class="life-form">
+            <fieldset>
+              <legend>今天的状态</legend>
+              <div class="choice-grid scroller" data-name="context">
+                <button type="button" class="choice active" data-value="一个人">一个人</button>
+                <button type="button" class="choice" data-value="和朋友">和朋友</button>
+                <button type="button" class="choice" data-value="约会">约会</button>
+                <button type="button" class="choice" data-value="家里待着">家里待着</button>
+                <button type="button" class="choice" data-value="下班后">下班后</button>
+                <button type="button" class="choice" data-value="想整理一下生活">想整理一下生活</button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>城市</legend>
+              <div class="choice-grid scroller" data-name="city">
+                <button type="button" class="choice active" data-value="上海">上海</button>
+                <button type="button" class="choice" data-value="北京">北京</button>
+                <button type="button" class="choice" data-value="杭州">杭州</button>
+                <button type="button" class="choice" data-value="成都">成都</button>
+                <button type="button" class="choice" data-value="广州">广州</button>
+                <button type="button" class="choice" data-value="自定义">自定义</button>
+              </div>
+              <input class="custom-city" id="customCity" type="text" placeholder="输入你的城市" aria-label="自定义城市">
+            </fieldset>
+
+            <fieldset>
+              <legend>时间</legend>
+              <div class="choice-grid scroller" data-name="time">
+                <button type="button" class="choice" data-value="今天下午">今天下午</button>
+                <button type="button" class="choice" data-value="今晚">今晚</button>
+                <button type="button" class="choice active" data-value="周末半天">周末半天</button>
+                <button type="button" class="choice" data-value="周末一天">周末一天</button>
+                <button type="button" class="choice" data-value="两天一夜">两天一夜</button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>现在更想要</legend>
+              <div class="choice-grid scroller" data-name="mood">
+                <button type="button" class="choice" data-value="想放松">想放松</button>
+                <button type="button" class="choice active" data-value="想独处">安静一点</button>
+                <button type="button" class="choice" data-value="想社交">热闹一点</button>
+                <button type="button" class="choice" data-value="想省钱">少花点钱</button>
+                <button type="button" class="choice" data-value="想被治愈">被接住</button>
+                <button type="button" class="choice" data-value="想重启生活">重新整理</button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>预算</legend>
+              <div class="choice-grid scroller" data-name="budget">
+                <button type="button" class="choice" data-value="100元以内">100元以内</button>
+                <button type="button" class="choice active" data-value="100-300元">100-300元</button>
+                <button type="button" class="choice" data-value="300-600元">300-600元</button>
+                <button type="button" class="choice" data-value="不设限">不设限</button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>更喜欢的感觉</legend>
+              <div class="choice-grid scroller" data-name="style">
+                <button type="button" class="choice active" data-value="松弛感">松弛感</button>
+                <button type="button" class="choice" data-value="Citywalk">Citywalk</button>
+                <button type="button" class="choice" data-value="文艺感">文艺感</button>
+                <button type="button" class="choice" data-value="精致感">精致感</button>
+                <button type="button" class="choice" data-value="高出片">高出片</button>
+                <button type="button" class="choice" data-value="低成本">低成本</button>
+                <button type="button" class="choice" data-value="治愈系">治愈系</button>
+              </div>
+            </fieldset>
+
+            <label class="wish-label" for="wish">想对今天说点什么</label>
+            <textarea id="wish" rows="5" placeholder="我最近有点累，周末想出去走走，不想太贵，但希望能拍一点好看的照片。">我最近有点累，周末想出去走走，不想太贵，但希望能拍一点好看的照片。</textarea>
+
+            <button class="generate-btn" id="generateBtn" type="submit">帮我想想今天</button>
+          </form>
+        </aside>
+
+        <section class="life-results" aria-live="polite">
+          <div id="emptyState" class="empty-state">
+            <span></span>
+            <h2>先丢一句想法过来。</h2>
+            <p>它会帮你整理成一段能真的过下去的小安排，不用很厉害，也不用很满。</p>
+          </div>
+
+          <div id="loadingState" class="loading-state hidden">
+            <p>正在把今天整理得轻一点……</p>
+            <div class="loading-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div id="resultApp" class="result-app hidden">
+            <div id="wayOptions" class="way-options scroller"></div>
+            <div id="planCards" class="plan-stack"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="cooler-section section-pad" id="cooler">
+      <div class="section-intro">
+        <span class="eyebrow">种草冷静器</span>
+        <h2>买之前先冷静两分钟，看看是真的会用，还是只是刷到心动。</h2>
+        <p>不是劝你别买，是帮你把心动和冲动分开一点。</p>
+      </div>
+
+      <div class="cooler-tool">
+        <div class="cooler-input">
+          <label for="wishItem">最近被什么种草了？</label>
+          <input id="wishItem" type="text" placeholder="比如：香薰机、拍照好看的杯子、通勤包">
+          <button class="soft-btn" id="coolBtn" type="button">帮我冷静一下</button>
+        </div>
+        <div id="coolerResult" class="cooler-result">
+          <p class="quiet-text">输入一个心动的东西，先陪你想想它会不会真的进入生活。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes-section section-pad" id="notes">
+      <div class="section-intro">
+        <span class="eyebrow">笔记生成</span>
+        <h2>不一定要发出去，也可以只是把今天记下来，留给自己看。</h2>
+        <p>选一种记录方式，它会把刚才的小安排整理成更像人的文字。</p>
+      </div>
+
+      <div class="record-tool">
+        <div class="record-tabs scroller" data-record-tabs>
+          <button type="button" class="record-tab active" data-record-intent="自己留着">自己留着</button>
+          <button type="button" class="record-tab" data-record-intent="发朋友圈">发朋友圈</button>
+          <button type="button" class="record-tab" data-record-intent="发小红书">发小红书</button>
+          <button type="button" class="record-tab" data-record-intent="发给朋友">发给朋友</button>
+        </div>
+        <div id="recordPreview" class="record-preview">
+          <p class="quiet-text">先在上面想想今天，或者直接切换记录方式看看不同语气。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">这段记录已复制。</div>
+  <script src="script.js"></script>
+</body>
+</html>
